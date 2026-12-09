@@ -1,0 +1,7 @@
+D:\C#\secondApp\secondApp\obj\Debug\secondApp.csproj.AssemblyReference.cache
+D:\C#\secondApp\secondApp\obj\Debug\secondApp.csproj.CoreCompileInputs.cache
+D:\C#\secondApp\secondApp\bin\Debug\secondApp.exe.config
+D:\C#\secondApp\secondApp\bin\Debug\secondApp.exe
+D:\C#\secondApp\secondApp\bin\Debug\secondApp.pdb
+D:\C#\secondApp\secondApp\obj\Debug\secondApp.exe
+D:\C#\secondApp\secondApp\obj\Debug\secondApp.pdb

@@ -1,0 +1,7 @@
+D:\C#\Div4APro\Div4APro\bin\Debug\Div4APro.exe.config
+D:\C#\Div4APro\Div4APro\bin\Debug\Div4APro.exe
+D:\C#\Div4APro\Div4APro\bin\Debug\Div4APro.pdb
+D:\C#\Div4APro\Div4APro\obj\Debug\Div4APro.csproj.AssemblyReference.cache
+D:\C#\Div4APro\Div4APro\obj\Debug\Div4APro.csproj.CoreCompileInputs.cache
+D:\C#\Div4APro\Div4APro\obj\Debug\Div4APro.exe
+D:\C#\Div4APro\Div4APro\obj\Debug\Div4APro.pdb

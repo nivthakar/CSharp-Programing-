@@ -1,0 +1,7 @@
+D:\C#\SyBCA_DIVB\SyBCA_DIVB\bin\Debug\SyBCA_DIVB.exe.config
+D:\C#\SyBCA_DIVB\SyBCA_DIVB\bin\Debug\SyBCA_DIVB.exe
+D:\C#\SyBCA_DIVB\SyBCA_DIVB\bin\Debug\SyBCA_DIVB.pdb
+D:\C#\SyBCA_DIVB\SyBCA_DIVB\obj\Debug\SyBCA_DIVB.csproj.AssemblyReference.cache
+D:\C#\SyBCA_DIVB\SyBCA_DIVB\obj\Debug\SyBCA_DIVB.csproj.CoreCompileInputs.cache
+D:\C#\SyBCA_DIVB\SyBCA_DIVB\obj\Debug\SyBCA_DIVB.exe
+D:\C#\SyBCA_DIVB\SyBCA_DIVB\obj\Debug\SyBCA_DIVB.pdb

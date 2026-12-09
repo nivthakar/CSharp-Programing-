@@ -1,0 +1,7 @@
+D:\C#\DivForAUserINput\DivForAUserINput\bin\Debug\DivForAUserINput.exe.config
+D:\C#\DivForAUserINput\DivForAUserINput\bin\Debug\DivForAUserINput.exe
+D:\C#\DivForAUserINput\DivForAUserINput\bin\Debug\DivForAUserINput.pdb
+D:\C#\DivForAUserINput\DivForAUserINput\obj\Debug\DivForAUserINput.csproj.AssemblyReference.cache
+D:\C#\DivForAUserINput\DivForAUserINput\obj\Debug\DivForAUserINput.csproj.CoreCompileInputs.cache
+D:\C#\DivForAUserINput\DivForAUserINput\obj\Debug\DivForAUserINput.exe
+D:\C#\DivForAUserINput\DivForAUserINput\obj\Debug\DivForAUserINput.pdb

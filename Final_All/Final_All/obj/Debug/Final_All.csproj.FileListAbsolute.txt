@@ -1,0 +1,7 @@
+D:\C#\Final_All\Final_All\bin\Debug\Final_All.exe.config
+D:\C#\Final_All\Final_All\bin\Debug\Final_All.exe
+D:\C#\Final_All\Final_All\bin\Debug\Final_All.pdb
+D:\C#\Final_All\Final_All\obj\Debug\Final_All.csproj.AssemblyReference.cache
+D:\C#\Final_All\Final_All\obj\Debug\Final_All.csproj.CoreCompileInputs.cache
+D:\C#\Final_All\Final_All\obj\Debug\Final_All.exe
+D:\C#\Final_All\Final_All\obj\Debug\Final_All.pdb

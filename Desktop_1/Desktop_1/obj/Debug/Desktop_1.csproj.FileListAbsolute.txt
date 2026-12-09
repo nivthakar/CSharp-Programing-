@@ -1,0 +1,14 @@
+D:\C#\Desktop_1\Desktop_1\bin\Debug\Desktop_1.exe.config
+D:\C#\Desktop_1\Desktop_1\bin\Debug\Desktop_1.exe
+D:\C#\Desktop_1\Desktop_1\bin\Debug\Desktop_1.pdb
+D:\C#\Desktop_1\Desktop_1\obj\Debug\Desktop_1.csproj.AssemblyReference.cache
+D:\C#\Desktop_1\Desktop_1\obj\Debug\Desktop_1.Properties.Resources.resources
+D:\C#\Desktop_1\Desktop_1\obj\Debug\Desktop_1.csproj.GenerateResource.cache
+D:\C#\Desktop_1\Desktop_1\obj\Debug\Desktop_1.csproj.CoreCompileInputs.cache
+D:\C#\Desktop_1\Desktop_1\obj\Debug\Desktop_1.exe
+D:\C#\Desktop_1\Desktop_1\obj\Debug\Desktop_1.pdb
+D:\C#\Desktop_1\Desktop_1\obj\Debug\Desktop_1.Form1.resources
+D:\C#\Desktop_1\Desktop_1\bin\Debug\DotLiquid.dll
+D:\C#\Desktop_1\Desktop_1\bin\Debug\DotLiquid.xml
+D:\C#\Desktop_1\Desktop_1\bin\Debug\it\DotLiquid.resources.dll
+D:\C#\Desktop_1\Desktop_1\obj\Debug\Desktop_1.csproj.Up2Date

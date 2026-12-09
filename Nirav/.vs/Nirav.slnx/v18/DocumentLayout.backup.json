@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\Nirav\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Nirav||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27EFC7D1-6F7D-4591-B4AF-CB2513F46DFF}|Nirav\\Nirav.csproj|d:\\c#\\nirav\\nirav\\for.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27EFC7D1-6F7D-4591-B4AF-CB2513F46DFF}|Nirav\\Nirav.csproj|solutionrelative:nirav\\for.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27EFC7D1-6F7D-4591-B4AF-CB2513F46DFF}|Nirav\\Nirav.csproj|d:\\c#\\nirav\\nirav\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27EFC7D1-6F7D-4591-B4AF-CB2513F46DFF}|Nirav\\Nirav.csproj|solutionrelative:nirav\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27EFC7D1-6F7D-4591-B4AF-CB2513F46DFF}|Nirav\\Nirav.csproj|d:\\c#\\nirav\\nirav\\program_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27EFC7D1-6F7D-4591-B4AF-CB2513F46DFF}|Nirav\\Nirav.csproj|solutionrelative:nirav\\program_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27EFC7D1-6F7D-4591-B4AF-CB2513F46DFF}|Nirav\\Nirav.csproj|d:\\c#\\nirav\\nirav\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Nirav",
+              "DocumentMoniker": "D:\\C#\\Nirav\\Nirav\\Nirav.csproj",
+              "RelativeDocumentMoniker": "Nirav\\Nirav.csproj",
+              "ToolTip": "D:\\C#\\Nirav\\Nirav\\Nirav.csproj*",
+              "RelativeToolTip": "Nirav\\Nirav.csproj*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-21T14:20:26.86Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "For.cs",
+              "DocumentMoniker": "D:\\C#\\Nirav\\Nirav\\For.cs",
+              "RelativeDocumentMoniker": "Nirav\\For.cs",
+              "ToolTip": "D:\\C#\\Nirav\\Nirav\\For.cs",
+              "RelativeToolTip": "Nirav\\For.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T14:18:37.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program_1.cs",
+              "DocumentMoniker": "D:\\C#\\Nirav\\Nirav\\Program_1.cs",
+              "RelativeDocumentMoniker": "Nirav\\Program_1.cs",
+              "ToolTip": "D:\\C#\\Nirav\\Nirav\\Program_1.cs",
+              "RelativeToolTip": "Nirav\\Program_1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T14:13:07.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\Nirav\\Nirav\\Program.cs",
+              "RelativeDocumentMoniker": "Nirav\\Program.cs",
+              "ToolTip": "D:\\C#\\Nirav\\Nirav\\Program.cs",
+              "RelativeToolTip": "Nirav\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T14:06:42.23Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

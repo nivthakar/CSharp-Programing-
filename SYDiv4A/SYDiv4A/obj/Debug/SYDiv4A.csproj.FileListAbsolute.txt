@@ -1,0 +1,7 @@
+D:\C#\SYDiv4A\SYDiv4A\bin\Debug\SYDiv4A.exe.config
+D:\C#\SYDiv4A\SYDiv4A\bin\Debug\SYDiv4A.exe
+D:\C#\SYDiv4A\SYDiv4A\bin\Debug\SYDiv4A.pdb
+D:\C#\SYDiv4A\SYDiv4A\obj\Debug\SYDiv4A.csproj.AssemblyReference.cache
+D:\C#\SYDiv4A\SYDiv4A\obj\Debug\SYDiv4A.csproj.CoreCompileInputs.cache
+D:\C#\SYDiv4A\SYDiv4A\obj\Debug\SYDiv4A.exe
+D:\C#\SYDiv4A\SYDiv4A\obj\Debug\SYDiv4A.pdb

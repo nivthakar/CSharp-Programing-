@@ -1,0 +1,7 @@
+D:\C#\DemoProject\DemoProject\bin\Debug\DemoProject.exe.config
+D:\C#\DemoProject\DemoProject\bin\Debug\DemoProject.exe
+D:\C#\DemoProject\DemoProject\bin\Debug\DemoProject.pdb
+D:\C#\DemoProject\DemoProject\obj\Debug\DemoProject.csproj.AssemblyReference.cache
+D:\C#\DemoProject\DemoProject\obj\Debug\DemoProject.csproj.CoreCompileInputs.cache
+D:\C#\DemoProject\DemoProject\obj\Debug\DemoProject.exe
+D:\C#\DemoProject\DemoProject\obj\Debug\DemoProject.pdb

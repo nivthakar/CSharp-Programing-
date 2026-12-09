@@ -1,0 +1,7 @@
+D:\C#\SYDEMOc4\SYDEMOc4\bin\Debug\SYDEMOc4.exe.config
+D:\C#\SYDEMOc4\SYDEMOc4\bin\Debug\SYDEMOc4.exe
+D:\C#\SYDEMOc4\SYDEMOc4\bin\Debug\SYDEMOc4.pdb
+D:\C#\SYDEMOc4\SYDEMOc4\obj\Debug\SYDEMOc4.csproj.AssemblyReference.cache
+D:\C#\SYDEMOc4\SYDEMOc4\obj\Debug\SYDEMOc4.csproj.CoreCompileInputs.cache
+D:\C#\SYDEMOc4\SYDEMOc4\obj\Debug\SYDEMOc4.exe
+D:\C#\SYDEMOc4\SYDEMOc4\obj\Debug\SYDEMOc4.pdb

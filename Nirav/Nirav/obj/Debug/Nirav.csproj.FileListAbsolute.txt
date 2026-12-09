@@ -1,0 +1,7 @@
+D:\C#\Nirav\Nirav\bin\Debug\Nirav.exe.config
+D:\C#\Nirav\Nirav\bin\Debug\Nirav.exe
+D:\C#\Nirav\Nirav\bin\Debug\Nirav.pdb
+D:\C#\Nirav\Nirav\obj\Debug\Nirav.csproj.AssemblyReference.cache
+D:\C#\Nirav\Nirav\obj\Debug\Nirav.csproj.CoreCompileInputs.cache
+D:\C#\Nirav\Nirav\obj\Debug\Nirav.exe
+D:\C#\Nirav\Nirav\obj\Debug\Nirav.pdb

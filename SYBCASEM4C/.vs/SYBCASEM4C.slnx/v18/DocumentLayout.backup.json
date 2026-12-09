@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\SYBCASEM4C\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F28EC3-1B39-40A8-AC4E-80C945B727D3}|SYBCASEM4C\\SYBCASEM4C.csproj|d:\\c#\\sybcasem4c\\sybcasem4c\\pro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F28EC3-1B39-40A8-AC4E-80C945B727D3}|SYBCASEM4C\\SYBCASEM4C.csproj|solutionrelative:sybcasem4c\\pro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SYBCASEM4C||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F28EC3-1B39-40A8-AC4E-80C945B727D3}|SYBCASEM4C\\SYBCASEM4C.csproj|d:\\c#\\sybcasem4c\\sybcasem4c\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F28EC3-1B39-40A8-AC4E-80C945B727D3}|SYBCASEM4C\\SYBCASEM4C.csproj|solutionrelative:sybcasem4c\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F28EC3-1B39-40A8-AC4E-80C945B727D3}|SYBCASEM4C\\SYBCASEM4C.csproj|d:\\c#\\sybcasem4c\\sybcasem4c\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F28EC3-1B39-40A8-AC4E-80C945B727D3}|SYBCASEM4C\\SYBCASEM4C.csproj|solutionrelative:sybcasem4c\\day2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F28EC3-1B39-40A8-AC4E-80C945B727D3}|SYBCASEM4C\\SYBCASEM4C.csproj|d:\\c#\\sybcasem4c\\sybcasem4c\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pro.cs",
+              "DocumentMoniker": "D:\\C#\\SYBCASEM4C\\SYBCASEM4C\\Pro.cs",
+              "RelativeDocumentMoniker": "SYBCASEM4C\\Pro.cs",
+              "ToolTip": "D:\\C#\\SYBCASEM4C\\SYBCASEM4C\\Pro.cs",
+              "RelativeToolTip": "SYBCASEM4C\\Pro.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T04:22:28.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SYBCASEM4C",
+              "DocumentMoniker": "D:\\C#\\SYBCASEM4C\\SYBCASEM4C\\SYBCASEM4C.csproj",
+              "RelativeDocumentMoniker": "SYBCASEM4C\\SYBCASEM4C.csproj",
+              "ToolTip": "D:\\C#\\SYBCASEM4C\\SYBCASEM4C\\SYBCASEM4C.csproj",
+              "RelativeToolTip": "SYBCASEM4C\\SYBCASEM4C.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-24T04:19:01.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Day2.cs",
+              "DocumentMoniker": "D:\\C#\\SYBCASEM4C\\SYBCASEM4C\\Day2.cs",
+              "RelativeDocumentMoniker": "SYBCASEM4C\\Day2.cs",
+              "ToolTip": "D:\\C#\\SYBCASEM4C\\SYBCASEM4C\\Day2.cs",
+              "RelativeToolTip": "SYBCASEM4C\\Day2.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAtwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T04:15:23.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\SYBCASEM4C\\SYBCASEM4C\\Program.cs",
+              "RelativeDocumentMoniker": "SYBCASEM4C\\Program.cs",
+              "ToolTip": "D:\\C#\\SYBCASEM4C\\SYBCASEM4C\\Program.cs",
+              "RelativeToolTip": "SYBCASEM4C\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T04:45:39.729Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
