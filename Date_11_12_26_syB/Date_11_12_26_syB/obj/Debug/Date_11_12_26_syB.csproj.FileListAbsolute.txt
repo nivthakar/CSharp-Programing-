@@ -1,0 +1,7 @@
+D:\C#\CSharp-Programing-\Date_11_12_26_syB\Date_11_12_26_syB\bin\Debug\Date_11_12_26_syB.exe.config
+D:\C#\CSharp-Programing-\Date_11_12_26_syB\Date_11_12_26_syB\bin\Debug\Date_11_12_26_syB.exe
+D:\C#\CSharp-Programing-\Date_11_12_26_syB\Date_11_12_26_syB\bin\Debug\Date_11_12_26_syB.pdb
+D:\C#\CSharp-Programing-\Date_11_12_26_syB\Date_11_12_26_syB\obj\Debug\Date_11_12_26_syB.csproj.AssemblyReference.cache
+D:\C#\CSharp-Programing-\Date_11_12_26_syB\Date_11_12_26_syB\obj\Debug\Date_11_12_26_syB.csproj.CoreCompileInputs.cache
+D:\C#\CSharp-Programing-\Date_11_12_26_syB\Date_11_12_26_syB\obj\Debug\Date_11_12_26_syB.exe
+D:\C#\CSharp-Programing-\Date_11_12_26_syB\Date_11_12_26_syB\obj\Debug\Date_11_12_26_syB.pdb

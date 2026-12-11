@@ -1,0 +1,7 @@
+D:\C#\CSharp-Programing-\Dt_11_12_26\Dt_11_12_26\obj\Debug\Dt_11_12_26.csproj.AssemblyReference.cache
+D:\C#\CSharp-Programing-\Dt_11_12_26\Dt_11_12_26\obj\Debug\Dt_11_12_26.csproj.CoreCompileInputs.cache
+D:\C#\CSharp-Programing-\Dt_11_12_26\Dt_11_12_26\bin\Debug\Dt_11_12_26.exe.config
+D:\C#\CSharp-Programing-\Dt_11_12_26\Dt_11_12_26\bin\Debug\Dt_11_12_26.exe
+D:\C#\CSharp-Programing-\Dt_11_12_26\Dt_11_12_26\bin\Debug\Dt_11_12_26.pdb
+D:\C#\CSharp-Programing-\Dt_11_12_26\Dt_11_12_26\obj\Debug\Dt_11_12_26.exe
+D:\C#\CSharp-Programing-\Dt_11_12_26\Dt_11_12_26\obj\Debug\Dt_11_12_26.pdb

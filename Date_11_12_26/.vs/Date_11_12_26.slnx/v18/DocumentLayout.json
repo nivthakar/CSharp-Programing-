@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\CSharp-Programing-\\Date_11_12_26\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5F43D-C0F0-4C23-A5C0-41230719AAFB}|Date_11_12_26\\Date_11_12_26.csproj|d:\\c#\\csharp-programing-\\date_11_12_26\\date_11_12_26\\exe_demo1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B5F43D-C0F0-4C23-A5C0-41230719AAFB}|Date_11_12_26\\Date_11_12_26.csproj|solutionrelative:date_11_12_26\\exe_demo1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5F43D-C0F0-4C23-A5C0-41230719AAFB}|Date_11_12_26\\Date_11_12_26.csproj|d:\\c#\\csharp-programing-\\date_11_12_26\\date_11_12_26\\exe_demo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B5F43D-C0F0-4C23-A5C0-41230719AAFB}|Date_11_12_26\\Date_11_12_26.csproj|solutionrelative:date_11_12_26\\exe_demo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5F43D-C0F0-4C23-A5C0-41230719AAFB}|Date_11_12_26\\Date_11_12_26.csproj|d:\\c#\\csharp-programing-\\date_11_12_26\\date_11_12_26\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92B5F43D-C0F0-4C23-A5C0-41230719AAFB}|Date_11_12_26\\Date_11_12_26.csproj|solutionrelative:date_11_12_26\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Date_11_12_26||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92B5F43D-C0F0-4C23-A5C0-41230719AAFB}|Date_11_12_26\\Date_11_12_26.csproj|d:\\c#\\csharp-programing-\\date_11_12_26\\date_11_12_26\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "exe_demo1.cs",
+              "DocumentMoniker": "D:\\C#\\CSharp-Programing-\\Date_11_12_26\\Date_11_12_26\\exe_demo1.cs",
+              "RelativeDocumentMoniker": "Date_11_12_26\\exe_demo1.cs",
+              "ToolTip": "D:\\C#\\CSharp-Programing-\\Date_11_12_26\\Date_11_12_26\\exe_demo1.cs",
+              "RelativeToolTip": "Date_11_12_26\\exe_demo1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T02:50:09.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Date_11_12_26",
+              "DocumentMoniker": "D:\\C#\\CSharp-Programing-\\Date_11_12_26\\Date_11_12_26\\Date_11_12_26.csproj",
+              "RelativeDocumentMoniker": "Date_11_12_26\\Date_11_12_26.csproj",
+              "ToolTip": "D:\\C#\\CSharp-Programing-\\Date_11_12_26\\Date_11_12_26\\Date_11_12_26.csproj",
+              "RelativeToolTip": "Date_11_12_26\\Date_11_12_26.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-11T02:46:52.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "exe_demo.cs",
+              "DocumentMoniker": "D:\\C#\\CSharp-Programing-\\Date_11_12_26\\Date_11_12_26\\exe_demo.cs",
+              "RelativeDocumentMoniker": "Date_11_12_26\\exe_demo.cs",
+              "ToolTip": "D:\\C#\\CSharp-Programing-\\Date_11_12_26\\Date_11_12_26\\exe_demo.cs",
+              "RelativeToolTip": "Date_11_12_26\\exe_demo.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T02:44:56.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\CSharp-Programing-\\Date_11_12_26\\Date_11_12_26\\Program.cs",
+              "RelativeDocumentMoniker": "Date_11_12_26\\Program.cs",
+              "ToolTip": "D:\\C#\\CSharp-Programing-\\Date_11_12_26\\Date_11_12_26\\Program.cs",
+              "RelativeToolTip": "Date_11_12_26\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T02:38:25.715Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

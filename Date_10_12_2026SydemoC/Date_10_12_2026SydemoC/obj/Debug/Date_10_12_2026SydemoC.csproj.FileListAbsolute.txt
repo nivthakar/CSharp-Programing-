@@ -1,0 +1,7 @@
+D:\C#\CSharp-Programing-\Date_10_12_2026SydemoC\Date_10_12_2026SydemoC\bin\Debug\Date_10_12_2026SydemoC.exe.config
+D:\C#\CSharp-Programing-\Date_10_12_2026SydemoC\Date_10_12_2026SydemoC\bin\Debug\Date_10_12_2026SydemoC.exe
+D:\C#\CSharp-Programing-\Date_10_12_2026SydemoC\Date_10_12_2026SydemoC\bin\Debug\Date_10_12_2026SydemoC.pdb
+D:\C#\CSharp-Programing-\Date_10_12_2026SydemoC\Date_10_12_2026SydemoC\obj\Debug\Date_10_12_2026SydemoC.csproj.AssemblyReference.cache
+D:\C#\CSharp-Programing-\Date_10_12_2026SydemoC\Date_10_12_2026SydemoC\obj\Debug\Date_10_12_2026SydemoC.csproj.CoreCompileInputs.cache
+D:\C#\CSharp-Programing-\Date_10_12_2026SydemoC\Date_10_12_2026SydemoC\obj\Debug\Date_10_12_2026SydemoC.exe
+D:\C#\CSharp-Programing-\Date_10_12_2026SydemoC\Date_10_12_2026SydemoC\obj\Debug\Date_10_12_2026SydemoC.pdb
